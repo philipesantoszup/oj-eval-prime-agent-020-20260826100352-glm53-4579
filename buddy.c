@@ -113,7 +113,7 @@ int init_page(void *p, int pgcount)
 
 void *alloc_pages(int rank)
 {
-    int r, idx, prev, cur, minprev, minidx;
+    int r, prev, cur, minprev, minidx;
 
     if (rank < 1 || rank > MAX_RANK)
         return ERR_PTR(-EINVAL);
